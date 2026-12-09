@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Chemistry Encouragement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-bubbles" aria-hidden="true">
+    <span>H⁺</span><span>OH⁻</span><span>Na⁺</span><span>Cl⁻</span><span>H₂O</span>
+  </div>
+
+  <main class="page">
+    <section class="intro panel" id="intro">
+      <div class="eyebrow">A HUGE LAB-SIZED SURPRISE</div>
+      <h1>One last reaction...</h1>
+      <p>Encouragement before your final from the GROUP.</p>
+      <button id="openButton">Open your note <span>↗</span></button>
+      <div class="tiny-note">Prepared by your favorite Mayank and the Group.</div>
+    </section>
+
+    <section class="reveal panel hidden" id="reveal" aria-live="polite">
+      <div class="topline"><span class="dot"></span> CHEM 1220   YOU'VE GOT THIS</div>
+      <div class="character-wrap">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="molecule m1">+</div><div class="molecule m2">−</div>
+        <div class="ph-meter" role="img" aria-label="A cute smiling pH meter character showing pH 7.0">
+          <div class="meter-top"><span class="meter-light"></span><span class="meter-label">pH METER</span></div>
+          <div class="screen"><span class="screen-small">pH</span><strong>7.0</strong></div>
+          <div class="face"><span class="eye left"></span><span class="eye right"></span><span class="smile"></span></div>
+          <div class="meter-base"></div>
+          <div class="probe"></div><div class="probe-tip"></div>
+        </div>
+        <div class="bubble b1">H⁺</div><div class="bubble b2">OH⁻</div>
+        <div class="bubble b3">H₂O</div>
+      </div>
+      <h2>Good luck on your CHEM 1220 final!!!</h2>
+      <p class="message">Take a deep breath, trust what you've learned, and tackle each question with confidence. You've put in the work — now go show what you learned. You've got this!!!!!</p>
+      <div class="divider"><span></span><i>⚗</i><span></span></div>
+      <button class="again" id="againButton">Run the reaction again ↻</button>
+      <p class="signature">YOUR PERSONAL CHEMISTRY CHEER SQUAD</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
